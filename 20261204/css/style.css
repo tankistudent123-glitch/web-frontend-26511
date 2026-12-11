@@ -7,6 +7,10 @@
   --black: #292522;
   --gray: #77716b;
   --light-gray: #e8dfd5;
+  --bread-croissant: #e9c18a;
+  --bread-roll: #f0d6ae;
+  --bread-anpan: #e8d8a5;
+  --footer-divider: rgba(255, 255, 255, 0.3);
   --shadow: 0 4px 16px rgba(80, 55, 35, 0.08);
 }
 
@@ -115,8 +119,15 @@ body {
   flex: 1 1 340px;
 }
 
-.hero__eyebrow,
 .section__eyebrow {
+  margin: 0 0 8px;
+  color: var(--main);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.hero__eyebrow {
   margin: 0 0 8px;
   color: var(--main);
   font-size: 0.82rem;
@@ -226,15 +237,15 @@ body {
 }
 
 .bread-card__visual--croissant {
-  background: #e9c18a;
+  background: var(--bread-croissant);
 }
 
 .bread-card__visual--roll {
-  background: #f0d6ae;
+  background: var(--bread-roll);
 }
 
-.bread-card__visual--melon {
-  background: #e8d8a5;
+.bread-card__visual--anpan {
+  background: var(--bread-anpan);
 }
 
 .bread-card__body {
@@ -299,7 +310,10 @@ body {
   gap: 40px;
 }
 
-.information__news,
+.information__news {
+  flex: 1 1 380px;
+}
+
 .information__faq {
   flex: 1 1 380px;
 }
@@ -431,21 +445,41 @@ body {
   color: var(--gray);
 }
 
-.price-table,
+.price-table {
+  width: min(800px, 100%);
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
 .access-table {
   width: min(800px, 100%);
   margin: 0 auto;
   border-collapse: collapse;
 }
 
-.price-table__row,
+.price-table__row {
+  border-bottom: 1px solid var(--light-gray);
+}
+
 .access-table__row {
   border-bottom: 1px solid var(--light-gray);
 }
 
-.price-table__heading,
-.price-table__value,
-.access-table__heading,
+.price-table__heading {
+  padding: 14px 10px;
+  text-align: left;
+}
+
+.price-table__value {
+  padding: 14px 10px;
+  text-align: left;
+}
+
+.access-table__heading {
+  padding: 14px 10px;
+  text-align: left;
+}
+
 .access-table__value {
   padding: 14px 10px;
   text-align: left;
@@ -574,7 +608,7 @@ body {
 .footer__copyright {
   margin: 0;
   padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  border-top: 1px solid var(--footer-divider);
   font-size: 0.8rem;
   text-align: center;
 }
