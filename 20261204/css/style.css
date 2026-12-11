@@ -7,9 +7,6 @@
   --black: #292522;
   --gray: #77716b;
   --light-gray: #e8dfd5;
-  --bread-croissant: #e9c18a;
-  --bread-roll: #f0d6ae;
-  --bread-anpan: #e8d8a5;
   --footer-divider: rgba(255, 255, 255, 0.3);
   --shadow: 0 4px 16px rgba(80, 55, 35, 0.08);
 }
@@ -234,18 +231,6 @@ body {
 .bread-card__visual {
   height: 180px;
   background: var(--light-gray);
-}
-
-.bread-card__visual--croissant {
-  background: var(--bread-croissant);
-}
-
-.bread-card__visual--roll {
-  background: var(--bread-roll);
-}
-
-.bread-card__visual--anpan {
-  background: var(--bread-anpan);
 }
 
 .bread-card__body {
